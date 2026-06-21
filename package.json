@@ -14,7 +14,7 @@
 	"author": "Kieran Simpson",
 	"repository": {
 		"type": "git",
-		"url": "git@github.com:kierans/koa-stream-length.git"
+		"url": "git+https://github.com/kierans/koa-stream-length.git"
 	},
 	"files": [
 		"src",
